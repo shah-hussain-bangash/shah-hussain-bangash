@@ -16,7 +16,19 @@ At Zenith Group, I build Arabic and English AI assistants with Azure OpenAI and 
 | [FinAgent Enterprise](https://github.com/shah-hussain-bangash/finagent-enterprise) | I built a synthetic AML investigation workflow that ties independent reviewer decisions to report versions and evidence snapshots. All five GitHub Actions jobs passed on the tested revision. [Walkthrough at `6c0bb87`](https://github.com/shah-hussain-bangash/finagent-enterprise/blob/6c0bb8714e8f4abe991712692b01cffbd32bb73f/docs/workspace-demo-walkthrough.md) · [CI results](https://github.com/shah-hussain-bangash/finagent-enterprise/actions/runs/44917079385) |
 | [Aviation Intelligence Nexus](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus) | I redesigned the flight-data audit to run month by month and reconciled **2.84 million historical US domestic flight records**. [75-second walkthrough](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/case-study/assets/aviation-intelligence-nexus-walkthrough.mp4) · [Tableau workbook](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/tableau/README.md) · [Analysis report](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/tableau/ANALYSIS_REPORT.md) |
 
-### More enterprise AI and data engineering
+## Selected Research & Publications
+
+I’ve co-authored research on applied machine learning, IoT security, and intelligent transport. The related projects show how I apply model evaluation, governance, and system design in my engineering work.
+
+| Selected publication | Related engineering work |
+| --- | --- |
+| [A Comparative Analysis of Intrusion Detection in IoT Network Using Machine Learning](https://doi.org/10.1007/978-3-031-05752-6_10) (2022) | [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) |
+| [Integrating Machine Learning and Deep Learning Approaches for Efficient Malware Detection in IoT-Based Smart Cities](https://jcbi.org/index.php/Main/article/view/246) (2023) | [EDGEOPS](https://github.com/shah-hussain-bangash/AI-Edge-Semiconductor-Career-Projects.) |
+| [Cruising into the Future: Navigating the Challenges and Advancements in Autonomous Vehicle Technology](https://jcbi.org/index.php/Main/article/view/245) (2023) | [Aviation Intelligence Nexus](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus) |
+
+[Selected publications by topic](research/PUBLICATIONS.md) · [Google Scholar](https://scholar.google.com/citations?user=GAg6zsMAAAAJ&hl=en)
+
+## More Enterprise AI and Data Engineering
 
 | Project | What it demonstrates |
 | --- | --- |
