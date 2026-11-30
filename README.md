@@ -6,7 +6,7 @@ Dubai, UAE · I build Arabic–English document AI and agent workflows with evid
 
 At Zenith Group, I build Arabic and English AI assistants with Azure OpenAI and Azure AI Search and own their APIs and release pipelines.
 
-[Featured AI case studies](#featured-ai-case-studies) · [AI Automation](#ai-automation) · [Web & Client Delivery](#web--client-delivery) · [Cloud Deployments](#cloud-deployments)
+[Featured AI case studies](#featured-ai-case-studies) · [Interview guide](docs/AI_ARCHITECTURE_INTERVIEW_GUIDE.md) · [AI Automation](#ai-automation) · [Web & Client Delivery](#web--client-delivery) · [Cloud Deployments](#cloud-deployments)
 
 ## Featured AI case studies
 
