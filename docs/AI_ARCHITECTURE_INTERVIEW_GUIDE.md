@@ -14,7 +14,7 @@ I build Arabic–English document AI and governed agent workflows. The cases bel
 | Project | What to show | Result you can cite |
 | --- | --- | --- |
 | NAWA Document Intelligence | Show the Arabic upload, the pinned source version, the analyst’s denied approval, and the separate reviewer’s decision. Explain what the replacement worker had to recover. | The queued job became ready **695 ms** after worker launch in one local Keycloak and PostgreSQL rehearsal. A fresh API instance retained the approval, source version, and audit history. [Rehearsal and reproduction steps](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/AUTHENTICATED_PORTAL_RECOVERY_REHEARSAL.md) |
-| NEXUS AI Control | Walk through the policy and approval boundary. Explain how the system records a timeout as an uncertain outcome for reconciliation and binds approval to the original request and destination. | Four hosted CI jobs succeeded on the reviewed baseline. [Architecture case study](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md) · [CI run](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/44884584540) |
+| NEXUS AI Control | Walk through the policy and approval boundary. Explain how the system records a timeout as an uncertain outcome for reconciliation and binds approval to the original request and destination. | Ten required hosted CI jobs passed for the merged local-pilot integration. [Architecture case study](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md) · [Merged integration and test results](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111) |
 | FinAgent Enterprise | Open a synthetic AML case. Show how the reviewer can inspect the evidence snapshot and distinguish findings from unanswered questions. | Five hosted CI jobs succeeded on the tested revision. [Pinned walkthrough](https://github.com/shah-hussain-bangash/finagent-enterprise/blob/6c0bb8714e8f4abe991712692b01cffbd32bb73f/docs/workspace-demo-walkthrough.md) · [CI run](https://github.com/shah-hussain-bangash/finagent-enterprise/actions/runs/44917079385) |
 
 **90-second walkthrough.** Spend 15 seconds on the risk of acting on an unsupported extracted value, 30 seconds on evidence and reviewer separation, 30 seconds on recovery and the audit trail, and 15 seconds on what remains before an institutional pilot. The rehearsal used synthetic documents and disposable infrastructure. The recovery figure is one observation.
@@ -27,6 +27,10 @@ I build Arabic–English document AI and governed agent workflows. The cases bel
 | DataNexus AI Enterprise | Trace January 2024 taxi data through accepted and quarantined rows to the Power BI reporting snapshot. Explain why 17 accepted rows were outside the reporting period. | The local integrity record shows **9 of 9 checks passed**. **2,926,979** accepted trips matched the January pickup window. [Data-quality evidence](https://github.com/shah-hussain-bangash/DataNexus-AI-Enterprise#power-bi-data-analysis-report) · [Power BI project](https://github.com/shah-hussain-bangash/DataNexus-AI-Enterprise/tree/main/dashboards/powerbi) |
 
 **90-second walkthrough.** Spend 20 seconds on lineage, 35 seconds on temporal validation and the false-alert trade-off, 20 seconds on data reconciliation, and 15 seconds on the conditions for an airline pilot. The delay results use historical US data. A UAE deployment would need a local baseline, an agreed alert budget, and prospective evaluation.
+
+## Architecture decisions and workplace delivery
+
+Use the [delivery evidence brief](ENTERPRISE_AI_DELIVERY_EVIDENCE.md) to prepare the Zenith integration decision and the NAWA and NEXUS trade-offs. State the environment, the evidence you checked, and the next measurement you would require before rollout.
 
 ## Questions to prepare for
 

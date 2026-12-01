@@ -8,6 +8,8 @@ I build Arabic–English document AI and agent workflows with evidence-linked de
 
 At Zenith Group, I build Arabic and English AI assistants with Azure OpenAI and Azure AI Search and own their APIs and release pipelines.
 
+[Enterprise AI delivery and architecture evidence](docs/ENTERPRISE_AI_DELIVERY_EVIDENCE.md) · Zenith integration decisions, NAWA bilingual evaluation, and NEXUS governance verification.
+
 [Featured AI case studies](#featured-ai-case-studies) · [AI Automation](#ai-automation) · [Cloud Deployments](#cloud-deployments) · [Additional Projects](#additional-projects)
 
 ## Featured AI case studies
@@ -15,7 +17,7 @@ At Zenith Group, I build Arabic and English AI assistants with Azure OpenAI and 
 | Project | What I built and how to verify it |
 | --- | --- |
 | [NAWA Document Intelligence](https://github.com/shah-hussain-bangash/nawa-document-intelligence) | I built Arabic–English quotation processing with source evidence and human review. Five local HTTP rehearsals with Keycloak and PostgreSQL verified queued-worker recovery and retained approvals and audit history. A separate synthetic prefill benchmark recorded **63 of 72** source-backed suggestions. [Benchmarks](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_WORKFLOW_AND_RECOVERY_BENCHMARK.md) · [Case study](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_CASE_STUDY.md) · [Scanned OCR evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/05-testing-evaluation/SYNTHETIC_SCANNED_QUOTATION_EVALUATION.md) · [Live prompt evaluation](https://github.com/shah-hussain-bangash/Prompt-Engineering/blob/main/case-studies/nawa-quotation-evaluation/OLLAMA_HOLDOUT_RESULTS_20261201.md) |
-| [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) | I tied approvals to the exact request and destination. When a timeout leaves the outcome uncertain, the workflow records it for reconciliation. [Case study](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md) · [Browser release check](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/FLAGSHIP_DEMO_GUIDE.md#automated-browser-release-check) |
+| [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) | I tied approvals to the exact request and destination. When a timeout leaves the outcome uncertain, the workflow records it for reconciliation. [Case study](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md) · [Browser release check](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/FLAGSHIP_DEMO_GUIDE.md#automated-browser-release-check) · [Merged pilot integration and 10 CI checks](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111) |
 | [FinAgent Enterprise](https://github.com/shah-hussain-bangash/finagent-enterprise) | I built a synthetic AML investigation workflow that ties independent reviewer decisions to report versions and evidence snapshots. All five GitHub Actions jobs passed on the tested revision. [Walkthrough at `6c0bb87`](https://github.com/shah-hussain-bangash/finagent-enterprise/blob/6c0bb8714e8f4abe991712692b01cffbd32bb73f/docs/workspace-demo-walkthrough.md) · [CI results](https://github.com/shah-hussain-bangash/finagent-enterprise/actions/runs/44917079385) |
 
 ## AI Automation
