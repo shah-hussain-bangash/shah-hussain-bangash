@@ -16,6 +16,8 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 | [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) | Governed agent execution with request-bound approvals, permission-aware retrieval and reconciliation after uncertain outcomes. |
 | [Private GPU Inference & Reliability Platform](https://github.com/shah-hussain-bangash/private-gpu-inference-platform) | Private model serving with bilingual release gates, rollback and incident diagnostics. On an RTX 3080, both load profiles completed 80/80 requests combined and inference recovered in 40.949 s after an observed outage. [Workstation evidence](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/c145f1ebe37da2f8f8274fec49ba32453f67fdd0/docs/RTX3080-WORKSTATION-REHEARSAL.md). |
 
+[Dubai AI interview kit](docs/DUBAI_AI_INTERVIEW_KIT.md) · Two-minute demo, CV bullets, and three measured engineering stories.
+
 ## Engineering evidence
 
 [Flagship verification index](docs/FLAGSHIP_ENGINEERING_EVIDENCE.md) · Tests, CI, local packaging, security, and architecture trade-offs for NAWA, NEXUS, and Private GPU.
