@@ -19,7 +19,7 @@ Shah Hussain Bangash · Dubai, UAE
 | AI latency and cost | Gateway p95 for successful queries, failure count, and attributable model and platform cost per completed query. State currency, included cost categories and reporting window. |
 | Time saved | Compare active operator time for matched tasks. Report the observed sample total and per-task difference. Label any monthly projection as an estimate. |
 
-Record the deployed revision and the workflow I owned alongside the results. Keep raw logs, prompts, transcripts and operator identifiers in the approved workspace. Publish only aggregates cleared for external sharing.
+Record the deployed revision and the workflow I owned alongside the results. Keep raw logs, prompts, transcripts and operator identifiers in the approved workspace. Publish only aggregates cleared for external sharing. The [pilot measurement guide and calculator](ZENITH_PILOT_MEASUREMENT.md) define the input and evidence review.
 
 [Architecture and verification](https://github.com/shah-hussain-bangash/enterprise-ai-production-systems/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) · [Zenith website delivery case studies](https://github.com/shah-hussain-bangash/zenith-group-web-development-portfolio#featured-case-studies)
 
