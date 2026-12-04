@@ -20,13 +20,14 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 - [Enterprise AI delivery evidence](docs/ENTERPRISE_AI_DELIVERY_EVIDENCE.md) covers my Zenith integration decisions, NAWA evaluation and NEXUS governance tests.
 - [NAWA walkthrough and validation evidence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio#project-evidence) cover document intake, comparison and reviewer workflows. The public preview uses synthetic data and temporary storage.
+- [NAWA mixed-script OCR regression](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/mixed-script-ocr-2026-12-04.json) records 12/12 exact fields across two synthetic mixed-language scans after the fix. Arabic-only scans still required review.
 - [NEXUS browser release check](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/FLAGSHIP_DEMO_GUIDE.md#automated-browser-release-check) and [pilot integration CI](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111) cover the reproducible governance workflows.
 - [Private inference architecture case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) covers release decisions, Kubernetes recovery rehearsals and the remaining GPU measurements.
 - [Zenith Enterprise AI Workspace case study](https://github.com/shah-hussain-bangash/ENTERPRISE-AI-PRODUCTION-SYSTEMS/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) records 14 passing integration tests on controlled fixtures. Live adoption and time savings are still to be measured.
 
 ## AI automation
 
-The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) contains 24 documented and statically validated workflow exports for lead intake, CRM integrations, customer communications and website monitoring. The uptime monitor passed three local cases in n8n, including a loopback downtime alert. [Execution evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/workflows/16-uptime-monitor/first-execution.json).
+The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) contains 24 documented workflow exports. It records **16 fixture scenarios** in an isolated n8n runtime across lead intake, uptime, GA4, Search Console, PageSpeed and keyword ranking. [Collector evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/collector-execution-2026-12-04.json).
 
 ## Additional Projects
 
