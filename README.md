@@ -64,6 +64,7 @@ I contributed to website development, deployment, and business integrations for 
 
 - [When should a document AI assistant prefill a field?](docs/TECHNICAL_NOTE_DOCUMENT_EVIDENCE.md)
 - [An agent timed out after calling a tool. Should it retry?](docs/TECHNICAL_NOTE_GOVERNED_RETRIES.md)
+- [Testing n8n workflow behavior with isolated fixtures](docs/TECHNICAL_NOTE_N8N_FIXTURE_TESTS.md)
 - [Five-minute walkthroughs for NAWA, NEXUS and Private GPU](docs/FLAGSHIP_INTERVIEW_WALKTHROUGHS.md)
 - [AI architecture interview guide](docs/AI_ARCHITECTURE_INTERVIEW_GUIDE.md)
 - [Dubai AI job search plan and shortlist](docs/DUBAI_AI_JOB_SEARCH.md)
