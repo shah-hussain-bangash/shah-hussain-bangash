@@ -10,7 +10,16 @@ Shah Hussain Bangash · Dubai, UAE
 
 **Evidence.** Four observed response types produce distinct outcomes: expected health JSON, authentication required, blocked redirect, and invalid health response. The published verification reran **14 integration tests with zero failures** on controlled fixtures and records a fresh installation, type check, build and HTTP smoke test.
 
-**Workplace outcome to measure.** In an approved internal environment, record the number of operators, environments and completed sessions. Compare time to recognize a connection problem and route it correctly, using the same categories before and after. Report the time window and data source. The current case study has development verification. User adoption, support-time savings and live operational metrics are still pending.
+**Workplace measurement plan.** User adoption, support time and live operational metrics are pending. For the first internal pilot, use comparable baseline and pilot windows and export aggregate totals from approved sources.
+
+| Measure | How to report it |
+| --- | --- |
+| Adoption and volume | Distinct active operators and completed sessions or queries per window. Record the dates and count failed attempts separately. |
+| Connection triage | Median and p95 time from the start of a connection issue to correct routing. Report sample sizes and use the same issue categories in both windows. |
+| AI latency and cost | Gateway p95 for successful queries, failure count, and attributable model and platform cost per completed query. State currency, included cost categories and reporting window. |
+| Time saved | Compare active operator time for matched tasks. Report the observed sample total and per-task difference. Label any monthly projection as an estimate. |
+
+Record the deployed revision and the workflow I owned alongside the results. Keep raw logs, prompts, transcripts and operator identifiers in the approved workspace. Publish only aggregates cleared for external sharing.
 
 [Architecture and verification](https://github.com/shah-hussain-bangash/ENTERPRISE-AI-PRODUCTION-SYSTEMS/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) · [Zenith website delivery case studies](https://github.com/shah-hussain-bangash/Zenith-Group-Web-Development-Portfolio-#featured-case-studies)
 
