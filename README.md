@@ -59,7 +59,12 @@ I’ve co-authored research on applied machine learning, IoT security, and intel
 
 I contributed to website development, deployment, and business integrations for Zenith Group’s real estate websites. [Zenith Group web delivery case studies](https://github.com/shah-hussain-bangash/Zenith-Group-Web-Development-Portfolio-#featured-case-studies)
 
-[AI architecture interview guide](docs/AI_ARCHITECTURE_INTERVIEW_GUIDE.md)
+## Technical writing and interview demos
+
+- [When should a document AI assistant prefill a field?](docs/TECHNICAL_NOTE_DOCUMENT_EVIDENCE.md)
+- [An agent timed out after calling a tool. Should it retry?](docs/TECHNICAL_NOTE_GOVERNED_RETRIES.md)
+- [Five-minute walkthroughs for NAWA, NEXUS and Private GPU](docs/FLAGSHIP_INTERVIEW_WALKTHROUGHS.md)
+- [AI architecture interview guide](docs/AI_ARCHITECTURE_INTERVIEW_GUIDE.md)
 
 ## Contact
 
