@@ -15,6 +15,16 @@ I build Arabic–English document AI and governed AI workflows with source evide
 | Government entities and delivery partners | Senior AI Engineer or AI Solutions Architect | NAWA for separate Arabic and English quality evaluation, and NEXUS for review and audit controls. |
 | Consultancies and tech firms | AI Platform Engineer, Senior AI Engineer or AI Solutions Architect | Private GPU for release reliability and NEXUS for governed AI integration. |
 
+## First roles to review
+
+These public descriptions were available when assembling the shortlist. Confirm the application window and the monthly package with the employer.
+
+| Posting | Fit and evidence to use |
+| --- | --- |
+| [Datamatics Technologies · Senior AI Engineer, Dubai](https://ae.linkedin.com/jobs/view/ai-engineer-senior-at-datamatics-technologies-4492696098) | Lead with NAWA and Zenith Azure work. Check the six-month engagement, Arabic and English language expectations, Microsoft Purview and production responsibilities. |
+| [SCC Middle East · Senior AI Engineer, Dubai](https://aijobsuae.ae/jobs/90427) | The role covers RAG, agents and cloud deployment. Confirm whether you can demonstrate its mandatory enterprise Cohere experience before applying. |
+| [AWS · Senior Solutions Architect, UAE Enterprise](https://www.amazon.jobs/en/jobs/10610141/snr-solution-architect-uae-enterprise) | Stretch role for applicants who can verify customer-facing cloud delivery and the required years of design and implementation. Lead with NEXUS and Private GPU architecture evidence. |
+
 ## Weekly schedule and tracker
 
 Review ten suitable roles each week. Prioritize jobs with two or more matches to your evidence: bilingual document AI, Azure AI, governed agents, or model operations. Check location, employment terms, seniority requirements and required vendor experience before applying. Ask about the fixed monthly AED package when compensation is not given.
