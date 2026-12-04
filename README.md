@@ -1,49 +1,39 @@
 # Shah Hussain Bangash
 
-**Senior AI Engineer | Enterprise AI Solutions Architecture | Bilingual Document AI & Governed Agents**
+**Senior AI Engineer · Enterprise GenAI & Governed Agents**
 
-Dubai, UAE · **Master’s in Software Engineering**
+Dubai, UAE · Master’s in Software Engineering · 8+ years across software delivery and digital growth, including real estate marketing, SEO and GEO.
 
-I build Arabic–English document AI and agent workflows with evidence-linked decisions, human approvals, and audit trails.
+At Zenith Group, I build Arabic–English AI assistants with Azure OpenAI and Azure AI Search and own their APIs and release pipelines.
 
-At Zenith Group, I build Arabic and English AI assistants with Azure OpenAI and Azure AI Search and own their APIs and release pipelines.
-
-[Enterprise AI delivery and architecture evidence](docs/ENTERPRISE_AI_DELIVERY_EVIDENCE.md) · Zenith integration decisions, NAWA bilingual evaluation, and NEXUS governance verification.
-
-[Featured AI case studies](#featured-ai-case-studies) · [AI Automation](#ai-automation) · [Cloud Deployments](#cloud-deployments) · [Additional Projects](#additional-projects)
+In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were source-backed.
 
 ## Featured AI case studies
 
-| Project | What I built and how to verify it |
+| Project | What I built |
 | --- | --- |
-| [Adaptive SQL Tutor](https://github.com/shah-hussain-bangash/adaptive-sql-tutor) | I built a FastAPI tutor that changes its hints based on SQL mistakes and repeated attempts. Implemented unaided assessments and aggregate reporting for an adaptive-versus-fixed-hints pilot. [11 passing tests on Python 3.11 and 3.12](https://github.com/shah-hussain-bangash/adaptive-sql-tutor/actions/runs/46840545678) · [Educator review and pilot plan](https://github.com/shah-hussain-bangash/adaptive-sql-tutor/blob/main/docs/SQL-Tutor-Educator-Review-and-Pilot.md). Educator review and learner results are pending. |
-| [NAWA Document Intelligence](https://github.com/shah-hussain-bangash/nawa-document-intelligence) | I built Arabic–English quotation processing with source evidence and human review. Five local HTTP rehearsals with Keycloak and PostgreSQL verified queued-worker recovery and retained approvals and audit history. A separate synthetic prefill benchmark recorded **63 of 72** source-backed suggestions. [Benchmarks](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_WORKFLOW_AND_RECOVERY_BENCHMARK.md) · [Case study](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_CASE_STUDY.md) · [Scanned OCR evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/05-testing-evaluation/SYNTHETIC_SCANNED_QUOTATION_EVALUATION.md) · [Live prompt evaluation](https://github.com/shah-hussain-bangash/Prompt-Engineering/blob/main/case-studies/nawa-quotation-evaluation/OLLAMA_HOLDOUT_RESULTS_20261201.md) |
-| [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) | I tied approvals to the exact request and destination. When a timeout leaves the outcome uncertain, the workflow records it for reconciliation. [Case study](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md) · [Browser release check](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/FLAGSHIP_DEMO_GUIDE.md#automated-browser-release-check) · [Merged pilot integration and 10 CI checks](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111) |
-| [FinAgent Enterprise](https://github.com/shah-hussain-bangash/finagent-enterprise) | I built a synthetic AML investigation workflow that ties independent reviewer decisions to report versions and evidence snapshots. All five GitHub Actions jobs passed on the tested revision. [Walkthrough at `6c0bb87`](https://github.com/shah-hussain-bangash/finagent-enterprise/blob/6c0bb8714e8f4abe991712692b01cffbd32bb73f/docs/workspace-demo-walkthrough.md) · [CI results](https://github.com/shah-hussain-bangash/finagent-enterprise/actions/runs/44917079385) |
+| [NAWA Document Intelligence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio) | Arabic–English quotation extraction and comparison with source evidence and independent human review. |
+| [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) | Governed agent execution with request-bound approvals, permission-aware retrieval and reconciliation after uncertain outcomes. |
+| [Private GPU Inference & Reliability Platform](https://github.com/shah-hussain-bangash/private-gpu-inference-platform) | Private model serving with bilingual release gates, rollback and incident diagnostics. Serving and failure recovery were rehearsed with CPU fixtures. |
 
-## AI Automation
+## Engineering evidence
 
-My [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/N8N-AI-Automation-Portfolio-) contains **24 documented workflow exports** for lead management, CRM integrations, customer communications, and website monitoring. Each includes setup guidance and static validation. Execution results are pending. [Featured workflows and test scenarios](https://github.com/shah-hussain-bangash/N8N-AI-Automation-Portfolio-#featured-workflows) · [Workflow catalog](https://github.com/shah-hussain-bangash/N8N-AI-Automation-Portfolio-#projects)
+- [Enterprise AI delivery evidence](docs/ENTERPRISE_AI_DELIVERY_EVIDENCE.md) covers my Zenith integration decisions, NAWA evaluation and NEXUS governance tests.
+- [NAWA walkthrough and validation evidence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio#project-evidence) cover document intake, comparison and reviewer workflows. The public preview uses synthetic data and temporary storage.
+- [NEXUS browser release check](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/FLAGSHIP_DEMO_GUIDE.md#automated-browser-release-check) and [pilot integration CI](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111) cover the reproducible governance workflows.
+- [Private inference architecture case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) covers release decisions, Kubernetes recovery rehearsals and the remaining GPU measurements.
+- [Zenith Enterprise AI Workspace case study](https://github.com/shah-hussain-bangash/ENTERPRISE-AI-PRODUCTION-SYSTEMS/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) records 14 passing integration tests on controlled fixtures. Live adoption and time savings are still to be measured.
 
-## Cloud Deployments
+## AI automation
 
-- **Zenith Enterprise AI Workspace** — development workspace. [Architecture case study](https://github.com/shah-hussain-bangash/ENTERPRISE-AI-PRODUCTION-SYSTEMS/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md)
-- **Dubai Property Developers** — [Verified local workflow and screenshots](https://github.com/shah-hussain-bangash/dubai-property-developers/blob/main/docs/verification/website-operations-local-2026-11-24.md)
-- **Dubai Visa Flow** — development portal. Public availability is unverified.
-
-<details>
-<summary>Direct development URLs (availability unverified)</summary>
-
-- [Zenith Enterprise AI Workspace](https://zenith-ai-workspace.duckdns.org/sign-in)
-- [Dubai Property Developers](https://dubai-property-test.duckdns.org/)
-- [Dubai Visa Flow](https://dubaivisaflow.duckdns.org/portal)
-
-</details>
+The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/N8N-AI-Automation-Portfolio-) contains 24 documented and statically validated workflow exports for lead intake, CRM integrations, customer communications and website monitoring. Live execution evidence is pending.
 
 ## Additional Projects
 
 | Project | What it demonstrates |
 | --- | --- |
+| [FinAgent Enterprise](https://github.com/shah-hussain-bangash/finagent-enterprise) | I built a synthetic AML investigation workflow that ties independent reviewer decisions to report versions and evidence snapshots. All five GitHub Actions jobs passed on the tested revision. [Walkthrough at `6c0bb87`](https://github.com/shah-hussain-bangash/finagent-enterprise/blob/6c0bb8714e8f4abe991712692b01cffbd32bb73f/docs/workspace-demo-walkthrough.md) · [CI results](https://github.com/shah-hussain-bangash/finagent-enterprise/actions/runs/44917079385) |
+| [Adaptive SQL Tutor](https://github.com/shah-hussain-bangash/adaptive-sql-tutor) | I built a FastAPI tutor that changes its hints based on SQL mistakes and repeated attempts. Implemented unaided assessments and aggregate reporting for an adaptive-versus-fixed-hints pilot. [11 passing tests on Python 3.11 and 3.12](https://github.com/shah-hussain-bangash/adaptive-sql-tutor/actions/runs/46840545678) · [Educator review and pilot plan](https://github.com/shah-hussain-bangash/adaptive-sql-tutor/blob/main/docs/SQL-Tutor-Educator-Review-and-Pilot.md). Educator review and learner results are pending. |
 | [Aviation Intelligence Nexus](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus) | I redesigned the flight-data audit to run month by month and reconciled **2.84 million historical US domestic flight records**. [75-second walkthrough](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/case-study/assets/aviation-intelligence-nexus-walkthrough.mp4) · [Tableau workbook](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/tableau/README.md) · [Analysis report](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/tableau/ANALYSIS_REPORT.md) |
 | [DataNexus AI Enterprise](https://github.com/shah-hussain-bangash/DataNexus-AI-Enterprise) | I built a local data pipeline and six-page Power BI report with validated NYC taxi data and stored MTA transit observations from bounded collection runs. The January 2024 report covers **2.93 million accepted trips with January pickup dates**. [Power BI project](https://github.com/shah-hussain-bangash/DataNexus-AI-Enterprise/tree/main/dashboards/powerbi) |
 | [IndustrialAI Sentinel](https://github.com/shah-hussain-bangash/IndustrialAI-Sentinel) | Runnable local demo for equipment condition monitoring, maintenance review, and work-order tracking. |
@@ -71,4 +61,6 @@ I contributed to website development, deployment, and business integrations for 
 
 [AI architecture interview guide](docs/AI_ARCHITECTURE_INTERVIEW_GUIDE.md)
 
-I’m interested in UAE opportunities in senior AI engineering, enterprise AI solutions architecture, and applied AI for aviation. [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/)
+## Contact
+
+For Senior AI Engineer opportunities in Dubai, reach me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/).
