@@ -29,7 +29,7 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 ## AI automation
 
-The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) contains 24 documented workflow exports. It records **16 fixture scenarios** in an isolated n8n runtime across lead intake, uptime, GA4, Search Console, PageSpeed and keyword ranking. [Collector evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/collector-execution-2026-12-04.json).
+The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) contains 24 workflow exports and **20 CI-verified fixture scenarios** across lead intake, approval routing, uptime, GA4, Search Console, PageSpeed and keyword ranking. Its lead rehearsal reproduced a duplicate-branch failure and verified that only explicit Boolean approval reaches the two mock delivery endpoints. [Hosted execution evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/47268275668).
 
 ## Additional Projects
 
