@@ -18,6 +18,8 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 ## Engineering evidence
 
+[Flagship verification index](docs/FLAGSHIP_ENGINEERING_EVIDENCE.md) · Tests, CI, local packaging, security, and architecture trade-offs for NAWA, NEXUS, and Private GPU.
+
 - [Enterprise AI delivery evidence](docs/ENTERPRISE_AI_DELIVERY_EVIDENCE.md) covers my Zenith integration decisions, NAWA evaluation and NEXUS governance tests.
 - [NAWA walkthrough and validation evidence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio#project-evidence) cover document intake, comparison and reviewer workflows. The public preview uses synthetic data and temporary storage.
 - [NAWA mixed-script OCR regression](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/mixed-script-ocr-2026-12-04.json) records 12/12 exact fields across two synthetic mixed-language scans after the fix. Arabic-only scans still required review.
