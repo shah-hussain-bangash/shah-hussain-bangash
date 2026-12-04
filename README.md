@@ -18,6 +18,12 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 [Dubai AI interview kit](docs/DUBAI_AI_INTERVIEW_KIT.md) · Two-minute demo, CV bullets, and three measured engineering stories.
 
+## Portfolio Video
+
+[![Watch Shah Hussain Bangash’s portfolio walkthrough on YouTube](https://img.youtube.com/vi/larVeHcsgnU/hqdefault.jpg)](https://youtu.be/larVeHcsgnU)
+
+▶ [Watch my portfolio walkthrough on YouTube](https://youtu.be/larVeHcsgnU)
+
 ## Engineering evidence
 
 [Flagship verification index](docs/FLAGSHIP_ENGINEERING_EVIDENCE.md) · Tests, CI, local packaging, security, and architecture trade-offs for NAWA, NEXUS, and Private GPU.
