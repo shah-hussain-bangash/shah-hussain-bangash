@@ -23,7 +23,7 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 - [NAWA mixed-script OCR regression](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/mixed-script-ocr-2026-12-04.json) records 12/12 exact fields across two synthetic mixed-language scans after the fix. Arabic-only scans still required review.
 - [NEXUS browser release check](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/FLAGSHIP_DEMO_GUIDE.md#automated-browser-release-check) and [pilot integration CI](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111) cover the reproducible governance workflows.
 - [Private inference architecture case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) covers release decisions, Kubernetes recovery rehearsals and the remaining GPU measurements.
-- [Zenith Enterprise AI Workspace case study](https://github.com/shah-hussain-bangash/ENTERPRISE-AI-PRODUCTION-SYSTEMS/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) records 14 passing integration tests on controlled fixtures. Live adoption and time savings are still to be measured.
+- [Zenith Enterprise AI Workspace case study](https://github.com/shah-hussain-bangash/enterprise-ai-production-systems/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) records 14 passing integration tests on controlled fixtures. Live adoption and time savings are still to be measured.
 
 ## AI automation
 
@@ -36,9 +36,9 @@ The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai
 | [FinAgent Enterprise](https://github.com/shah-hussain-bangash/finagent-enterprise) | I built a synthetic AML investigation workflow that ties independent reviewer decisions to report versions and evidence snapshots. All five GitHub Actions jobs passed on the tested revision. [Walkthrough at `6c0bb87`](https://github.com/shah-hussain-bangash/finagent-enterprise/blob/6c0bb8714e8f4abe991712692b01cffbd32bb73f/docs/workspace-demo-walkthrough.md) · [CI results](https://github.com/shah-hussain-bangash/finagent-enterprise/actions/runs/44917079385) |
 | [Adaptive SQL Tutor](https://github.com/shah-hussain-bangash/adaptive-sql-tutor) | I built a FastAPI tutor that changes its hints based on SQL mistakes and repeated attempts. Implemented unaided assessments and aggregate reporting for an adaptive-versus-fixed-hints pilot. [11 passing tests on Python 3.11 and 3.12](https://github.com/shah-hussain-bangash/adaptive-sql-tutor/actions/runs/46840545678) · [Educator review and pilot plan](https://github.com/shah-hussain-bangash/adaptive-sql-tutor/blob/main/docs/SQL-Tutor-Educator-Review-and-Pilot.md). Educator review and learner results are pending. |
 | [Aviation Intelligence Nexus](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus) | I redesigned the flight-data audit to run month by month and reconciled **2.84 million historical US domestic flight records**. [75-second walkthrough](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/case-study/assets/aviation-intelligence-nexus-walkthrough.mp4) · [Tableau workbook](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/tableau/README.md) · [Analysis report](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus/blob/main/docs/tableau/ANALYSIS_REPORT.md) |
-| [DataNexus AI Enterprise](https://github.com/shah-hussain-bangash/DataNexus-AI-Enterprise) | I built a local data pipeline and six-page Power BI report with validated NYC taxi data and stored MTA transit observations from bounded collection runs. The January 2024 report covers **2.93 million accepted trips with January pickup dates**. [Power BI project](https://github.com/shah-hussain-bangash/DataNexus-AI-Enterprise/tree/main/dashboards/powerbi) |
-| [IndustrialAI Sentinel](https://github.com/shah-hussain-bangash/IndustrialAI-Sentinel) | Runnable local demo for equipment condition monitoring, maintenance review, and work-order tracking. |
-| [SupplyPilot AI](https://github.com/shah-hussain-bangash/SupplyPilot-AI) | Procurement prototype covering supplier quotations, approval, simulated purchasing, and invoice reconciliation. |
+| [DataNexus AI Enterprise](https://github.com/shah-hussain-bangash/datanexus-ai-enterprise) | I built a local data pipeline and six-page Power BI report with validated NYC taxi data and stored MTA transit observations from bounded collection runs. The January 2024 report covers **2.93 million accepted trips with January pickup dates**. [Power BI project](https://github.com/shah-hussain-bangash/datanexus-ai-enterprise/tree/main/dashboards/powerbi) |
+| [IndustrialAI Sentinel](https://github.com/shah-hussain-bangash/industrialai-sentinel) | Runnable local demo for equipment condition monitoring, maintenance review, and work-order tracking. |
+| [SupplyPilot AI](https://github.com/shah-hussain-bangash/supplypilot-ai) | Procurement prototype covering supplier quotations, approval, simulated purchasing, and invoice reconciliation. |
 
 ### Edge AI and semiconductor engineering
 
@@ -58,7 +58,7 @@ I’ve co-authored research on applied machine learning, IoT security, and intel
 
 ## Selected Web Delivery
 
-I contributed to website development, deployment, and business integrations for Zenith Group’s real estate websites. [Zenith Group web delivery case studies](https://github.com/shah-hussain-bangash/Zenith-Group-Web-Development-Portfolio-#featured-case-studies)
+I contributed to website development, deployment, and business integrations for Zenith Group’s real estate websites. [Zenith Group web delivery case studies](https://github.com/shah-hussain-bangash/zenith-group-web-development-portfolio#featured-case-studies)
 
 ## Technical writing and interview demos
 
