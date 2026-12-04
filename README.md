@@ -26,7 +26,7 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 ## AI automation
 
-The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/N8N-AI-Automation-Portfolio-) contains 24 documented and statically validated workflow exports for lead intake, CRM integrations, customer communications and website monitoring. Live execution evidence is pending.
+The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) contains 24 documented and statically validated workflow exports for lead intake, CRM integrations, customer communications and website monitoring. The uptime monitor passed three local cases in n8n, including a loopback downtime alert. [Execution evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/workflows/16-uptime-monitor/first-execution.json).
 
 ## Additional Projects
 
@@ -41,7 +41,7 @@ The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/N8N-AI
 
 ### Edge AI and semiconductor engineering
 
-[EDGEOPS](https://github.com/shah-hussain-bangash/AI-Edge-Semiconductor-Career-Projects.) — I built a local industrial-operations prototype with authenticated APIs, synthetic observation evidence, incidents and maintenance drafts. Verified evidence covers installation, recovery, retained source snapshots, offline capture summaries and delivery integrity checks; four CI workflow families passed at reviewed commit `63411f9`. Hardware connection and physical validation are pending. [Project evidence](docs/edgeops/EVIDENCE.md) · [Visual walkthrough](docs/edgeops/VISUAL-WALKTHROUGH.md) · [PDF brief](docs/edgeops/EDGEOPS-Software-Evidence-Brief.pdf) · [Hardware preparation pack](docs/edgeops/HARDWARE-ARRIVAL-PACK.md) · [Draft implementation](https://github.com/shah-hussain-bangash/AI-Edge-Semiconductor-Career-Projects./pull/2)
+[EDGEOPS](https://github.com/shah-hussain-bangash/ai-edge-semiconductor-career-projects) — I built a local industrial-operations prototype with authenticated APIs, synthetic observation evidence, incidents and maintenance drafts. Verified evidence covers installation, recovery, retained source snapshots, offline capture summaries and delivery integrity checks; four CI workflow families passed at reviewed commit `63411f9`. Hardware connection and physical validation are pending. [Project evidence](docs/edgeops/EVIDENCE.md) · [Visual walkthrough](docs/edgeops/VISUAL-WALKTHROUGH.md) · [PDF brief](docs/edgeops/EDGEOPS-Software-Evidence-Brief.pdf) · [Hardware preparation pack](docs/edgeops/HARDWARE-ARRIVAL-PACK.md) · [Draft implementation](https://github.com/shah-hussain-bangash/ai-edge-semiconductor-career-projects/pull/2)
 
 ## Selected Research & Publications
 
@@ -50,7 +50,7 @@ I’ve co-authored research on applied machine learning, IoT security, and intel
 | Selected publication | Related engineering work |
 | --- | --- |
 | [A Comparative Analysis of Intrusion Detection in IoT Network Using Machine Learning](https://doi.org/10.1007/978-3-031-05752-6_10) (2022) | [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) |
-| [Integrating Machine Learning and Deep Learning Approaches for Efficient Malware Detection in IoT-Based Smart Cities](https://jcbi.org/index.php/Main/article/view/246) (2023) | [EDGEOPS](https://github.com/shah-hussain-bangash/AI-Edge-Semiconductor-Career-Projects.) |
+| [Integrating Machine Learning and Deep Learning Approaches for Efficient Malware Detection in IoT-Based Smart Cities](https://jcbi.org/index.php/Main/article/view/246) (2023) | [EDGEOPS](https://github.com/shah-hussain-bangash/ai-edge-semiconductor-career-projects) |
 | [Cruising into the Future: Navigating the Challenges and Advancements in Autonomous Vehicle Technology](https://jcbi.org/index.php/Main/article/view/245) (2023) | [Aviation Intelligence Nexus](https://github.com/shah-hussain-bangash/aviation-intelligence-nexus) |
 
 [Selected publications by topic](research/PUBLICATIONS.md) · [Google Scholar](https://scholar.google.com/citations?user=GAg6zsMAAAAJ&hl=en)
@@ -68,4 +68,4 @@ I contributed to website development, deployment, and business integrations for 
 
 ## Contact
 
-For Senior AI Engineer opportunities in Dubai, reach me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/).
+For Senior AI Engineer opportunities in Dubai, reach me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/). [One-page CV draft](docs/SENIOR_AI_ENGINEER_CV.md).
