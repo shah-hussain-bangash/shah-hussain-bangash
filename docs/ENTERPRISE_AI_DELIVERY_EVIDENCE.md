@@ -21,7 +21,7 @@ Shah Hussain Bangash · Dubai, UAE
 
 Record the deployed revision and the workflow I owned alongside the results. Keep raw logs, prompts, transcripts and operator identifiers in the approved workspace. Publish only aggregates cleared for external sharing.
 
-[Architecture and verification](https://github.com/shah-hussain-bangash/ENTERPRISE-AI-PRODUCTION-SYSTEMS/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) · [Zenith website delivery case studies](https://github.com/shah-hussain-bangash/Zenith-Group-Web-Development-Portfolio-#featured-case-studies)
+[Architecture and verification](https://github.com/shah-hussain-bangash/enterprise-ai-production-systems/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) · [Zenith website delivery case studies](https://github.com/shah-hussain-bangash/zenith-group-web-development-portfolio#featured-case-studies)
 
 ## NAWA. Keep extracted values traceable
 
@@ -31,7 +31,7 @@ Record the deployed revision and the workflow I owned alongside the results. Kee
 
 **Operational evidence.** Five loopback trials verified worker replacement and retained source, approval and audit evidence. The recorded median from launching the replacement worker to observing a ready response was **536.91 ms**. The production-mode browser rehearsal used local HTTPS, Keycloak and disposable PostgreSQL. Hosted staging and real-tenant acceptance remain open.
 
-[Workflow benchmark](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_WORKFLOW_AND_RECOVERY_BENCHMARK.md) · [Browser rehearsal](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_PRODUCTION_MODE_REHEARSAL.md) · [Evidence-gate results and reproduction](https://github.com/shah-hussain-bangash/Prompt-Engineering/blob/main/case-studies/nawa-quotation-evaluation/EVIDENCE_GUARD_20261201.md)
+[Workflow benchmark](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_WORKFLOW_AND_RECOVERY_BENCHMARK.md) · [Browser rehearsal](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_PRODUCTION_MODE_REHEARSAL.md) · [Evidence-gate results and reproduction](https://github.com/shah-hussain-bangash/prompt-engineering/blob/main/case-studies/nawa-quotation-evaluation/EVIDENCE_GUARD_20261201.md)
 
 ## NEXUS. Preserve review authority after timeouts
 
