@@ -65,6 +65,7 @@ I contributed to website development, deployment, and business integrations for 
 - [An agent timed out after calling a tool. Should it retry?](docs/TECHNICAL_NOTE_GOVERNED_RETRIES.md)
 - [Five-minute walkthroughs for NAWA, NEXUS and Private GPU](docs/FLAGSHIP_INTERVIEW_WALKTHROUGHS.md)
 - [AI architecture interview guide](docs/AI_ARCHITECTURE_INTERVIEW_GUIDE.md)
+- [Dubai AI job search plan and shortlist](docs/DUBAI_AI_JOB_SEARCH.md)
 
 ## Contact
 
