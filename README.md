@@ -24,7 +24,16 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 ▶ [Watch my portfolio walkthrough on YouTube](https://youtu.be/larVeHcsgnU)
 
-## Engineering evidence
+## Architecture & Engineering Case Studies
+
+| Case study area | Evidence and scope |
+| --- | --- |
+| **AI Solutions Architecture Case Studies** | [NAWA architecture and design decisions](https://github.com/shah-hussain-bangash/ai-system-design/blob/main/projects/nawa-document-intelligence/README.md) — service boundaries, source versioning, human review, storage choices and failure handling. |
+| **Enterprise Architecture Case Studies** | [Zenith Enterprise AI Workspace](https://github.com/shah-hussain-bangash/enterprise-ai-production-systems/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) — independent application access boundaries and controlled connection verification. |
+| **Real-World AI Pilot Results** | [Pilot measurement protocol and reporting](docs/ZENITH_PILOT_MEASUREMENT.md) — real workplace results are **pending**; the current calculator was checked with synthetic inputs. |
+| **Bilingual AI Evaluation Benchmarks** | [NAWA quotation quality and error analysis](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/quotation-quality-milestone.md) · [Private-model bilingual evaluation](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/RTX3080-WORKSTATION-REHEARSAL.md#procurement-prompt-experiments) — language-specific accuracy, abstentions, regressions and documented limitations. |
+| **AI Incident Recovery and Rollback Case Study** | [Private inference recovery and release decisions](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) — controlled outage recovery, bilingual quality gates and Kubernetes rollback rehearsals; fixture and real-model evidence have separate scopes. |
+| **Governed CRM Integration Case Study** | [CRM reconciliation and contact-permission controls](https://github.com/shah-hussain-bangash/dubai-property-developers/blob/main/docs/saas-pilot/CRM-RECONCILIATION.md) — organization-scoped sync, minimal contact data, stable references and uncertain-outcome reconciliation. Local synthetic rehearsals are recorded; live sandbox acceptance remains pending. |
 
 [Flagship verification index](docs/FLAGSHIP_ENGINEERING_EVIDENCE.md) · Tests, CI, local packaging, security, and architecture trade-offs for NAWA, NEXUS, and Private GPU.
 
