@@ -12,11 +12,15 @@ Keep the dates for your hands-on GenAI work separate from the eight-plus years o
 ## CV bullets to tailor
 
 - Built an opt-in source-verification step for NAWA quotation drafts. In a six-document synthetic GPU challenge, it retained 27 of 29 parser-supported fields and withheld all seven fields with missing, conflicting, or invalid evidence. [NAWA public case study](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio#rtx-3080-evidence-rehearsal)
-- Built and rehearsed a private vLLM gateway with bilingual release checks and rollback. On an RTX 3080 workstation, two load profiles completed 80/80 measured requests, and one restart drill restored successful inference 40.949 seconds after the observed outage. [Workstation report](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/c145f1ebe37da2f8f8274fec49ba32453f67fdd0/docs/RTX3080-WORKSTATION-REHEARSAL.md)
+- Built and rehearsed a private vLLM gateway with bilingual release checks and rollback. On an RTX 3080 workstation, two load profiles completed 80/80 measured requests, and one restart drill restored successful inference 40.949 seconds after the first observed unready checkpoint. [Workstation report](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/c145f1ebe37da2f8f8274fec49ba32453f67fdd0/docs/RTX3080-WORKSTATION-REHEARSAL.md)
 - Built NEXUS approvals tied to the exact request and destination. The workflow records uncertain external outcomes for reconciliation before another attempt. The merged local-pilot integration passed ten GitHub CI checks. [NEXUS case study](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md) · [Integration evidence](https://github.com/shah-hussain-bangash/nexus-ai-control/pull/111)
 - Built readiness checks in the Zenith Enterprise AI Workspace that separate healthy services, authentication requirements, blocked redirects, and invalid health responses. The controlled development verification recorded 14 passing integration tests. [Zenith case study](https://github.com/shah-hussain-bangash/enterprise-ai-production-systems/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md)
 
-## Two-minute live demo
+## Document AI interview walkthrough
+
+For a banking document workflow, lead with [NAWA's frozen quotation evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/quotation-quality-milestone.md). Exact fields rose from 31 to 48 on that synthetic set, with zero incorrect emissions and 18 abstentions in the candidate. A separate synthetic Arabic tax set still missed all 12 expected rates. Show how the reviewer checks the pinned original page and enters the missing value. Then explain how you would carry the same review pattern into a LangGraph workflow for a cheque amount mismatch. The reviewer study was rehearsed with scripted tasks and awaits independent participants.
+
+## Two-minute demo
 
 Use the [redesigned GPU Operations branch](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/tree/feature/operations-ui-evidence) with its README's CPU demo start command. In a Codespace, use the private forwarded port. Open `/portfolio/` and `/ops/operations/#workstation-evidence` in separate tabs, and sign in with the provided demo credentials.
 

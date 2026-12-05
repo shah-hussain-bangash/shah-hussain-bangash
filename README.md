@@ -78,6 +78,7 @@ I contributed to website development, deployment, and business integrations for 
 - [Five-minute walkthroughs for NAWA, NEXUS and Private GPU](docs/FLAGSHIP_INTERVIEW_WALKTHROUGHS.md)
 - [AI architecture interview guide](docs/AI_ARCHITECTURE_INTERVIEW_GUIDE.md)
 - [Dubai AI job search plan and shortlist](docs/DUBAI_AI_JOB_SEARCH.md)
+- [Portfolio validation status](docs/PORTFOLIO_VALIDATION_STATUS.md)
 
 ## Contact
 
