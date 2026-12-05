@@ -82,4 +82,4 @@ I contributed to website development, deployment, and business integrations for 
 
 ## Contact
 
-For Senior AI Engineer opportunities in Dubai, reach me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/). [One-page CV draft](docs/SENIOR_AI_ENGINEER_CV.md).
+For Senior AI Engineer opportunities in Dubai, reach me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/). [One-page CV (PDF)](docs/Shah-Hussain-Bangash-Senior-AI-Engineer-CV.pdf) · [Text version](docs/SENIOR_AI_ENGINEER_CV.md).
