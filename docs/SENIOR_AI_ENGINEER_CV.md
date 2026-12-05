@@ -14,9 +14,9 @@ Build Arabic–English AI assistants with Azure OpenAI and Azure AI Search, and 
 
 ## Selected projects
 
-- **NAWA Document Intelligence.** Arabic–English quotation review with evidence-linked extraction and human approval. A deterministic synthetic benchmark produced 63 of 72 source-backed prefill suggestions. [Public case study](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio)
+- **NAWA Document Intelligence.** Arabic–English quotation review with evidence-linked extraction and human approval. On a fixed synthetic quotation set, exact field matches rose from 31 to 48, with zero incorrect values emitted and 18 abstentions in the candidate. [Evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/quotation-quality-milestone.md)
 - **NEXUS AI Control.** Request-bound approvals, permission-aware retrieval, and reconciliation after uncertain execution outcomes. The merged local-pilot integration passed ten required GitHub Actions checks. [Architecture case study](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/case-study/NEXUS_AI_CONTROL_CASE_STUDY.md)
-- **Private GPU Inference & Reliability Platform.** Model-release quality gates, rollback, request telemetry, and Kubernetes failure rehearsals using CPU inference fixtures. [Engineering case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md)
+- **Private GPU Inference & Reliability Platform.** Built model-release quality gates and rehearsed recovery. An RTX 3080 workstation completed 80/80 synthetic streaming probes across two load profiles. The separate bilingual procurement challenge missed its quality gate. [Workstation report](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/c145f1ebe37da2f8f8274fec49ba32453f67fdd0/docs/RTX3080-WORKSTATION-REHEARSAL.md)
 
 ## Education and technologies
 
