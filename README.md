@@ -2,6 +2,8 @@
 
 **Senior AI Engineer · Enterprise GenAI & Governed Agents**
 
+[AI Engineering Portfolio](https://huggingface.co/spaces/shahhussain5592/AI-Engineering-Portfolio) · [Portfolio Video](https://youtu.be/larVeHcsgnU) · [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/)
+
 Dubai, UAE · Master’s in Software Engineering · 8+ years across software delivery and digital growth, including real estate marketing, SEO and GEO.
 
 At Zenith Group, I build Arabic–English AI assistants with Azure OpenAI and Azure AI Search and own their APIs and release pipelines.
