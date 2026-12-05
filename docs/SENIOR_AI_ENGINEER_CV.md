@@ -1,7 +1,7 @@
 # Shah Hussain Bangash
 
 **Senior AI Engineer · Enterprise GenAI & Governed Agents**  
-Dubai, UAE · [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/) · [GitHub](https://github.com/shah-hussain-bangash)
+Dubai, UAE · [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/) · [GitHub](https://github.com/shah-hussain-bangash) · [AI Engineering Portfolio](https://huggingface.co/spaces/shahhussain5592/AI-Engineering-Portfolio)
 
 ## Profile
 
