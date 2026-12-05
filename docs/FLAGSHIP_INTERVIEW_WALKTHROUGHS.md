@@ -28,12 +28,16 @@ Use the recorded evidence when a live demo is unavailable. State the tested envi
 
 ## Private GPU Inference & Reliability Platform
 
+Start the [CPU demo](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/feb8dde862610480db1258a26803deb94887e5c8/README.md#run-the-cpu-demo) before the interview, then open `/portfolio/`. Use **Start guided demo**. Keep the archived workstation report open in a second tab for the hardware discussion.
+
 | Time | Show or explain |
 | --- | --- |
-| 0:00–0:45 | Describe the decision between private and managed serving for Arabic and English requests. Identify the CPU fixtures used in this demo. |
-| 0:45–1:45 | Open Operations and show an active revision, request metrics, and incident evidence. |
-| 1:45–2:45 | Show a ready candidate that failed the Arabic quality gate. Explain why the release decision requires both operational readiness and a language-specific quality check. |
-| 2:45–4:00 | Show promotion, rollback, and the archived upstream-stall drill. Explain what a failed streaming request reports and why removing a serving endpoint can have a reliability cost. |
-| 4:00–5:00 | State what a sanctioned NVIDIA run would measure. Cover latency by load, memory, failover, and attributable serving cost. |
+| 0:00–0:45 | Describe serving bilingual requests behind a release gateway. Identify the current demo as synthetic CPU fixtures. |
+| 0:45–1:45 | Start the guided rehearsal and expand **English and Arabic probes**. Show that both sample responses matched and point out the request IDs. |
+| 1:45–2:45 | Expand **Block a regression**. The regressed revision completed every request and matched 12/12 English and 11/12 Arabic cases. Explain why the configured per-language quality gate withheld promotion. |
+| 2:45–4:00 | Expand **Promote a passing release**. The passing revision matched 12/12 in each language and remained active as `next` after a gateway restart. Click **View audit trail** and show that rollback restored `stable`. The generations record validation, promotion and rollback. |
+| 4:00–5:00 | Use the separate RTX 3080 report to discuss load and quality. The workstation completed 80/80 synthetic streaming probes across two load profiles. The procurement challenge scored 13/18 exact matches. Explain how you would measure capacity, failure recovery and attributable serving cost before a staging release. |
 
-[Architecture case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) · [CPU demo](https://github.com/shah-hussain-bangash/private-gpu-inference-platform#run-the-cpu-demo)
+The browser rehearsal was run on 5 December 2026 from [the tested source revision](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/tree/feb8dde862610480db1258a26803deb94887e5c8). It verified both probes, the blocked Arabic regression, persistence after restart, rollback and the **Download run evidence** control. The workstation candidate’s new accuracy replay remains open.
+
+[Architecture case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/feb8dde862610480db1258a26803deb94887e5c8/docs/CASE-STUDY.md) · [RTX 3080 workstation report](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/feb8dde862610480db1258a26803deb94887e5c8/docs/RTX3080-WORKSTATION-REHEARSAL.md)
