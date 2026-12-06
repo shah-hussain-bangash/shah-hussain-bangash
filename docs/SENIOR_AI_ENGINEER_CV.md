@@ -5,12 +5,12 @@ Dubai, UAE · [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87
 
 ## Profile
 
-8+ years across software delivery and digital growth, including real estate marketing, SEO and GEO. My AI engineering work focuses on Arabic–English document intelligence, Azure-backed assistants, and AI workflows with independent review and audit trails.
+I build Arabic–English document intelligence, Azure-backed retrieval systems, and AI workflows with independent review and audit trails. My earlier work includes applied NLP, machine learning and software delivery.
 
 ## Experience
 
 **Zenith Group · AI engineering and software delivery**  
-Build Arabic–English AI assistants with Azure OpenAI and Azure AI Search, and own their APIs and release pipelines. Built the Zenith workspace connection layer for independently authenticated applications. Its controlled-fixture verification passed 14 integration tests.
+Built Arabic–English AI assistants with Azure OpenAI and Azure AI Search and owned their APIs and release pipelines. Translated requirements from business, IT and compliance stakeholders into service designs and runbooks. Built the workspace connection layer for independently authenticated applications. Its controlled-fixture verification passed 14 integration tests. [Delivery evidence](ENTERPRISE_AI_DELIVERY_EVIDENCE.md).
 
 ## Selected projects
 
