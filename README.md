@@ -6,16 +6,14 @@
 
 Dubai, UAE · Master’s in Software Engineering · 8+ years across software delivery and digital growth, including real estate marketing, SEO and GEO.
 
-At Zenith Group, I build Arabic–English AI assistants with Azure OpenAI and Azure AI Search and own their APIs and release pipelines.
-
-In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were source-backed.
+My work at Zenith Group includes Arabic–English AI assistants using Azure OpenAI and Azure AI Search, ownership of their APIs and release pipelines, and integration with business workflows. [Workplace delivery and engineering evidence](docs/ENTERPRISE_AI_DELIVERY_EVIDENCE.md)
 
 ## Featured AI case studies
 
 | Project | What I built |
 | --- | --- |
-| [NAWA Document Intelligence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio) | Arabic–English quotation extraction and comparison with source evidence and independent human review. |
-| [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) | Governed agent execution with request-bound approvals, permission-aware retrieval and reconciliation after uncertain outcomes. |
+| [NAWA Document Intelligence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio) | Arabic–English quotation extraction with independent review. On a 12-fixture synthetic evaluation, exact fields rose from 31 to 48. The candidate emitted zero incorrect values and abstained on 18 fields. [Evaluation and Arabic OCR limitations](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/quotation-quality-milestone.md). |
+| [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) | Governed agent execution with request-bound approvals, permission-aware retrieval and reconciliation after uncertain outcomes. The local pilot used a synthetic connector. [Governance walkthrough](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/FLAGSHIP_DEMO_GUIDE.md#automated-browser-release-check). |
 | [Private GPU Inference & Reliability Platform](https://github.com/shah-hussain-bangash/private-gpu-inference-platform) | Private model serving with bilingual release gates, rollback and incident diagnostics. On an RTX 3080, both load profiles completed 80/80 requests combined and inference recovered in 40.949 s after an observed outage. [Workstation evidence](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/c145f1ebe37da2f8f8274fec49ba32453f67fdd0/docs/RTX3080-WORKSTATION-REHEARSAL.md). |
 
 [Dubai AI interview kit](docs/DUBAI_AI_INTERVIEW_KIT.md) · Two-minute demo, CV bullets, and three measured engineering stories.
@@ -32,7 +30,7 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 | --- | --- |
 | **AI Solutions Architecture Case Studies** | [NAWA architecture and design decisions](https://github.com/shah-hussain-bangash/ai-system-design/blob/main/projects/nawa-document-intelligence/README.md) — service boundaries, source versioning, human review, storage choices and failure handling. |
 | **Enterprise Architecture Case Studies** | [Zenith Enterprise AI Workspace](https://github.com/shah-hussain-bangash/enterprise-ai-production-systems/blob/main/docs/case-study/ZENITH_ENTERPRISE_AI_WORKSPACE_CASE_STUDY.md) — independent application access boundaries and controlled connection verification. |
-| **Real-World AI Pilot Results** | [Pilot measurement protocol and reporting](docs/ZENITH_PILOT_MEASUREMENT.md) — real workplace results are **pending**; the current calculator was checked with synthetic inputs. |
+| **Zenith workplace pilot protocol** | [Pilot measurement protocol and reporting](docs/ZENITH_PILOT_MEASUREMENT.md) — real workplace results are **pending**; the current calculator was checked with synthetic inputs. |
 | **Bilingual AI Evaluation Benchmarks** | [NAWA quotation quality and error analysis](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/quotation-quality-milestone.md) · [Private-model bilingual evaluation](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/RTX3080-WORKSTATION-REHEARSAL.md#procurement-prompt-experiments) — language-specific accuracy, abstentions, regressions and documented limitations. |
 | **AI Incident Recovery and Rollback Case Study** | [Private inference recovery and release decisions](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) — controlled outage recovery, bilingual quality gates and Kubernetes rollback rehearsals; fixture and real-model evidence have separate scopes. |
 | **Governed CRM Integration Case Study** | [CRM reconciliation and contact-permission controls](https://github.com/shah-hussain-bangash/dubai-property-developers/blob/main/docs/saas-pilot/CRM-RECONCILIATION.md) — organization-scoped sync, minimal contact data, stable references and uncertain-outcome reconciliation. Local synthetic rehearsals are recorded; live sandbox acceptance remains pending. |
@@ -93,4 +91,4 @@ I contributed to website development, deployment, and business integrations for 
 
 ## Contact
 
-For Senior AI Engineer opportunities in Dubai, reach me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/). [One-page CV draft](docs/SENIOR_AI_ENGINEER_CV.md).
+For Senior AI Engineer opportunities in Dubai and Abu Dhabi, reach me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/). [One-page CV draft](docs/SENIOR_AI_ENGINEER_CV.md).
