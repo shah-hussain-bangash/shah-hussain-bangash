@@ -48,7 +48,13 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 ## AI automation
 
-The [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) contains 24 workflow exports and **20 CI-verified fixture scenarios** across lead intake, approval routing, uptime, GA4, Search Console, PageSpeed and keyword ranking. Its lead rehearsal reproduced a duplicate-branch failure and verified that only explicit Boolean approval reaches the two mock delivery endpoints. [Hosted execution evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/47268275668).
+[n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) — 24 importable workflow exports covering AI-assisted CRM, approval-based communications, content publishing and website intelligence. The December 15 verification report records structural validation for all 24 exports and 23 repeatable fixture cases across six workflows. GitHub Actions run #26 completed successfully.
+
+[![n8n portfolio verification — recorded isolated execution evidence](https://raw.githubusercontent.com/shah-hussain-bangash/n8n-ai-automation-portfolio/main/docs/images/execution-evidence/portfolio-verification.png)](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/evidence/README.md)
+
+[Project showcase](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio#engineering-showcase) · [Evidence index](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/evidence/README.md) · [Successful CI run](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49492516339) · [Visual gallery](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/GALLERY.md)
+
+Tests use synthetic inputs and simulated integrations; live production acceptance remains separate.
 
 ## Additional Projects
 
