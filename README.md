@@ -48,6 +48,8 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 ## AI automation
 
+[Watch the two-minute n8n CRM walkthrough](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/case-study-assets/n8n_CRM_Evidence_Walkthrough.mp4) · Recorded synthetic execution evidence
+
 [n8n AI Automation Portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) — 24 importable workflow exports covering AI-assisted CRM, approval-based communications, content publishing and website intelligence. The December 15 verification report records structural validation for all 24 exports and 23 repeatable fixture cases across six workflows. GitHub Actions run #27 repeated the isolated checks and retained the execution outputs.
 
 [![n8n portfolio verification — recorded isolated execution evidence](https://raw.githubusercontent.com/shah-hussain-bangash/n8n-ai-automation-portfolio/main/docs/images/execution-evidence/portfolio-verification.png)](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/evidence/README.md)
