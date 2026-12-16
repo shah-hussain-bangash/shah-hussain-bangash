@@ -91,6 +91,12 @@ I contributed to website development, deployment, and business integrations for 
 
 My [AI-assisted website portfolio](https://github.com/shah-hussain-bangash/AI-Assisted-Web-Development-Portfolio) includes a 145-entry public catalog, six documented website case studies and 13 genuine desktop/mobile/Arabic-state captures. The dated review records navigation and sampled interface behaviour; message delivery and business outcomes remain unverified.
 
+## SEO Engineering & Digital Growth
+
+[END-TO-END SEO — ZENITH GROUP](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) — evidence-led technical SEO, Google Search Console, performance, AEO and GEO. The reported program scope is 320 websites; the public registry currently contains one documented case study.
+
+[SEO-001 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai) — V9–V13 implementation history, six verified permanent redirects, mobile Lighthouse performance improved from 89 to 99, and mobile hero payload reduced from 283 KB to 58 KB. The area guide achieved 100/100 mobile and desktop Lighthouse performance. [Actual screenshots and metrics](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence) · [Reproducible audit script](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/tools/audit_site.py). Ranking uplift and acquired backlinks remain unverified.
+
 ## Technical writing and interview demos
 
 - [When should a document AI assistant prefill a field?](docs/TECHNICAL_NOTE_DOCUMENT_EVIDENCE.md)
