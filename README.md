@@ -93,9 +93,11 @@ My [AI-assisted website portfolio](https://github.com/shah-hussain-bangash/AI-As
 
 ## SEO Engineering & Digital Growth
 
-[END-TO-END SEO — ZENITH GROUP](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) — evidence-led technical SEO, Google Search Console, performance, AEO and GEO. The reported program scope is 320 websites; the public registry currently contains one documented case study.
+[END-TO-END SEO — ZENITH GROUP](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) — evidence-led technical SEO, Google Search Console, performance, AEO and GEO. The reported program scope is 320 websites; the public registry contains one verified implementation case study and one active baseline audit.
 
 [SEO-001 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai) — V9–V13 implementation history, six verified permanent redirects, mobile Lighthouse performance improved from 89 to 99, and mobile hero payload reduced from 283 KB to 58 KB. The area guide achieved 100/100 mobile and desktop Lighthouse performance. [Actual screenshots and metrics](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence) · [Reproducible audit script](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/tools/audit_site.py). Ranking uplift and acquired backlinks remain unverified.
+
+[SEO-002 — Zenith Developer](https://github.com/shah-hussain-bangash/SEO-002-Zenith-Developer) — flagship WordPress SEO audit in progress; documented Search Console and sitemap baseline with evidence. No optimization outcomes claimed.
 
 **Selected SEO proof images — Average Rental Yield Dubai (16 December 2026)**
 
