@@ -97,6 +97,14 @@ My [AI-assisted website portfolio](https://github.com/shah-hussain-bangash/AI-As
 
 [SEO-001 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai) — V9–V13 implementation history, six verified permanent redirects, mobile Lighthouse performance improved from 89 to 99, and mobile hero payload reduced from 283 KB to 58 KB. The area guide achieved 100/100 mobile and desktop Lighthouse performance. [Actual screenshots and metrics](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence) · [Reproducible audit script](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/tools/audit_site.py). Ranking uplift and acquired backlinks remain unverified.
 
+**Selected SEO proof images — Average Rental Yield Dubai (16 December 2026)**
+
+| Lighthouse mobile 100/100 (area guide) | Live SEO automation (passed) |
+|---|---|
+| [![Actual Google PageSpeed report](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/area-guide-pagespeed-mobile.png)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/screenshots/area-guide-pagespeed-mobile.png) | [![Actual successful GitHub Actions public SEO smoke test](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/github-actions-seo-audit-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) |
+
+[Search Console screenshot evidence](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/gsc-baseline-2026-12-16.md) · [Structured data proof](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030) · [Executive PDF](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/docs/SEO-001-Executive-Case-Study.pdf) · [Full evidence gallery](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/README.md). Lighthouse scores are lab evidence, not proof of improved search rankings.
+
 ## Technical writing and interview demos
 
 - [When should a document AI assistant prefill a field?](docs/TECHNICAL_NOTE_DOCUMENT_EVIDENCE.md)
