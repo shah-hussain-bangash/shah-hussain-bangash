@@ -89,6 +89,8 @@ I’ve co-authored research on applied machine learning, IoT security, and intel
 
 I contributed to website development, deployment, and business integrations for Zenith Group’s real estate websites. [Zenith Group web delivery case studies](https://github.com/shah-hussain-bangash/zenith-group-web-development-portfolio#featured-case-studies)
 
+My [AI-assisted website catalog](https://github.com/shah-hussain-bangash/AI-Assisted-Web-Development-Portfolio) lists 145 Sites marked public in the connected account, with selected examples and a case-study verification plan. Individual functionality and business outcomes remain subject to review.
+
 ## Technical writing and interview demos
 
 - [When should a document AI assistant prefill a field?](docs/TECHNICAL_NOTE_DOCUMENT_EVIDENCE.md)
