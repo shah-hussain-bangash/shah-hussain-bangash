@@ -10,6 +10,8 @@ At Zenith Group, I build Arabic–English AI assistants with Azure OpenAI and Az
 
 In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were source-backed.
 
+[CV](docs/SENIOR_AI_ENGINEER_CV.md) · [Role fit and evidence gaps](docs/ROLE_TARGETING_PACK.md) · [Interview walkthroughs](docs/FLAGSHIP_INTERVIEW_WALKTHROUGHS.md)
+
 ## Featured AI case studies
 
 | Project | What I built |
@@ -116,7 +118,9 @@ My [AI-assisted website portfolio](https://github.com/shah-hussain-bangash/AI-As
 - [Testing n8n workflow behavior with isolated fixtures](docs/TECHNICAL_NOTE_N8N_FIXTURE_TESTS.md)
 - [Five-minute walkthroughs for NAWA, NEXUS and Private GPU](docs/FLAGSHIP_INTERVIEW_WALKTHROUGHS.md)
 - [AI architecture interview guide](docs/AI_ARCHITECTURE_INTERVIEW_GUIDE.md)
-- [Dubai AI job search plan and shortlist](docs/DUBAI_AI_JOB_SEARCH.md)
+- [Dubai AI job search plan and historical shortlist](docs/DUBAI_AI_JOB_SEARCH.md)
+- [Role-targeting pack](docs/ROLE_TARGETING_PACK.md)
+- [Application evidence tracker template](docs/APPLICATION_EVIDENCE_TRACKER.md)
 - [Portfolio validation status](docs/PORTFOLIO_VALIDATION_STATUS.md)
 
 ## Contact
