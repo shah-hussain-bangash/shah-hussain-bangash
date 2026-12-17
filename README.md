@@ -58,6 +58,8 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 The [two-minute real estate lead case study](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/REAL_ESTATE_LEAD_CASE_STUDY.md) traces a synthetic enquiry through Odoo lookup, AI drafting and Slack approval. In the recorded rehearsal, the approved enquiry reached both delivery endpoints and two denied replays updated the same lead without sending. The [EspoCRM regression report](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/evidence/2026-12-14/espocrm-export-regression.json) records five passing cases, including a lead message with quotation marks. Both rehearsals used simulated integrations.
 
+The [merged website-to-CRM integration](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/e0164d183ae127d1b2f75913e974ece34a2a5e40/docs/REAL_ESTATE_LEAD_CASE_STUDY.md#verified-website-to-crm-and-email-rehearsal) adds actual disposable n8n/Odoo persistence, exact-draft approval checks and one approved synthetic email captured in Mailpit. Verification includes 27 local enquiry tests and a controlled lost-acknowledgement test that blocks replay after SMTP acceptance. [Post-merge CI passed](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49982641131). The reviewer was simulated; live deployment, authenticated human review and external-recipient delivery remain pending.
+
 ## Additional Projects
 
 | Project | What it demonstrates |
