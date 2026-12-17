@@ -22,6 +22,8 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 [Dubai AI interview kit](docs/DUBAI_AI_INTERVIEW_KIT.md) · Two-minute demo, CV bullets, and three measured engineering stories.
 
+For a quick technical review, start with the [NAWA walkthrough](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio#see-the-workflow) and [bilingual evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/bilingual-quotation-evaluation.md). Then open the [NEXUS dispatch architecture decision](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/ADR-DISPATCH-REVALIDATION.md) and [focused CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/50063176238).
+
 ## Portfolio Video
 
 [![Watch Shah Hussain Bangash’s portfolio walkthrough on YouTube](https://img.youtube.com/vi/larVeHcsgnU/hqdefault.jpg)](https://youtu.be/larVeHcsgnU)
