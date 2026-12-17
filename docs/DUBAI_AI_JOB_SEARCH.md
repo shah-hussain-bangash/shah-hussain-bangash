@@ -6,18 +6,20 @@ Senior AI Engineer · Enterprise GenAI & Governed Agents
 **Short introduction**  
 I build Arabic–English document AI and governed AI workflows with source evidence, independent approvals and audit trails. At Zenith Group, I work on Azure OpenAI and Azure AI Search assistants, APIs and release pipelines. My GitHub includes reproducible evaluation, reliability and recovery evidence.
 
+See the [role-targeting pack](ROLE_TARGETING_PACK.md) for Senior, Lead and Principal qualification boundaries and the next evidence to build.
+
 ## Target opportunities
 
 | Employer type | Role to search for | Evidence to lead with |
 | --- | --- | --- |
-| Developers and real estate groups | Senior AI Engineer or GenAI Engineer | NAWA for bilingual quotation review and the n8n uptime execution for operations automation. |
+| Developers and real estate groups | Senior AI Engineer or GenAI Engineer | NAWA for bilingual quotation review and the n8n CRM/test-inbox integration for operations automation. |
 | Banks and fintech firms | Senior AI Engineer or Applied AI Engineer | NEXUS for authorization and reconciliation. Use FinAgent as a synthetic AML workflow example. |
 | Government entities and delivery partners | Senior AI Engineer or AI Solutions Architect | NAWA for separate Arabic and English quality evaluation, and NEXUS for review and audit controls. |
 | Consultancies and tech firms | AI Platform Engineer, Senior AI Engineer or AI Solutions Architect | Private GPU for release reliability and NEXUS for governed AI integration. |
 
-## First roles to review
+## Historical roles to recheck
 
-These public descriptions were available when assembling the shortlist. Confirm the application window and the monthly package with the employer.
+These descriptions were recorded in an earlier shortlist and were not revalidated as open on 17 December 2026. See the [dated role-targeting pack](ROLE_TARGETING_PACK.md) for primary-source benchmarks, role priorities and evidence gaps. Confirm the application window and monthly package directly with the employer.
 
 | Posting | Fit and evidence to use |
 | --- | --- |
