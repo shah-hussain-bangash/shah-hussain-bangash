@@ -37,3 +37,21 @@ Use the recorded evidence when a live demo is unavailable. State the tested envi
 | 4:00–5:00 | State what a sanctioned NVIDIA run would measure. Cover latency by load, memory, failover, and attributable serving cost. |
 
 [Architecture case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) · [CPU demo](https://github.com/shah-hussain-bangash/private-gpu-inference-platform#run-the-cpu-demo)
+
+## n8n · Enquiry, CRM, approval and recovery
+
+Use the recorded rehearsal if the disposable local services are not running. Start by saying that the CRM and SMTP inbox are real test services, the inputs and reviewer identities are synthetic, and the company WordPress site is not connected.
+
+| Time | Show or explain |
+| --- | --- |
+| 0:00–0:40 | Frame the problem: a business enquiry must retain its data and must not be blindly resent after an uncertain response. Identify the local/CI environment. |
+| 0:40–1:30 | Trace the six mapped Elementor fields through the local JSON bridge to the native Odoo record. Show phone-prefix retention, exact AED budget and Arabic area text. This is not a live WordPress submission. |
+| 1:30–2:20 | Show the request ledger: same-key replay returns the saved result, altered data conflicts, and an unresolved email identity remains held. Explain the single-host coordination boundary and direct-webhook bypass. |
+| 2:20–3:15 | Open the draft fingerprint and approval evidence. Explain request/CRM/draft/recipient binding, expiry and one-time claims. Show the independently inspected Mailpit capture. State that the reviewer was simulated and the inbox had no external relay. |
+| 3:15–4:10 | Show the deliberately lost acknowledgement after SMTP acceptance. An independent inbox read finds the message, but the ledger stays unknown and replay is blocked. Explain why API acceptance, recipient delivery and reconciliation are different observations. |
+| 4:10–4:45 | Show the merged backup/restore tests. A restored snapshot stays quarantined because it can omit remote work completed after the backup. No automatic release or production recovery objective is claimed. |
+| 4:45–5:00 | Close with the remaining acceptance: authenticated independent reviewer, authorized staging form, actual provider/test-recipient receipt and owner-led recovery. Live deployment remains pending. |
+
+[Recorded case study](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/0eb84c99b19f2c2f2d79a05acc0da7cd83496b4f/docs/REAL_ESTATE_LEAD_CASE_STUDY.md) · [Approval and SMTP rehearsal](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/0eb84c99b19f2c2f2d79a05acc0da7cd83496b4f/examples/website-enquiry/APPROVAL-REHEARSAL.md) · [Merged recovery guide](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/0eb84c99b19f2c2f2d79a05acc0da7cd83496b4f/docs/LEDGER-BACKUP-RESTORE.md) · [Hosted 34-test and CRM check](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49995166916)
+
+**Interview boundaries:** Do not describe this as customer adoption, measured time/cost savings, a real human approval, external email delivery or a distributed exactly-once guarantee. The 34 tests include seven local recovery tests and 27 existing enquiry/approval tests; they are not 34 production deployments or 34 business-impact measurements.
