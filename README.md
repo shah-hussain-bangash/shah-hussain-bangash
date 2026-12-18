@@ -68,6 +68,8 @@ The [merged website-to-CRM integration](https://github.com/shah-hussain-bangash/
 
 The [merged offline ledger backup and quarantined restore](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/0eb84c99b19f2c2f2d79a05acc0da7cd83496b4f/docs/LEDGER-BACKUP-RESTORE.md) adds consistent SQLite snapshots, checksum validation and a restore that cannot resume delivery automatically. The [reviewed candidate’s hosted check](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49995166916) passed all **34 tests**, including seven recovery tests, plus the disposable CRM/SMTP rehearsal. Stale snapshots remain quarantined until external reconciliation; Odoo recovery, encrypted scheduled backups and measured production recovery times remain pending.
 
+[AI Chatbot Development for Real Estate](https://github.com/shah-hussain-bangash/AI-Chatbot-Development-for-Real-Estate) documents a published Landbot demo, three case studies with synthetic QA screenshots, and importable n8n workflows for EspoCRM and Odoo. The QA runs verified routing and spreadsheet receipts. The direct Landbot-to-n8n handoff remains unverified.
+
 ## Additional Projects
 
 | Project | What it demonstrates |
