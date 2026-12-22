@@ -8,11 +8,11 @@ Use the recorded evidence when a live demo is unavailable. State the tested envi
 | --- | --- |
 | 0:00–0:45 | Explain why a procurement reviewer needs to trace extracted prices, quantities and dates back to the original Arabic or English quotation. |
 | 0:45–1:45 | Open the public walkthrough. Trace one quotation from upload to extraction and comparison, then show its source evidence. |
-| 1:45–2:45 | Show an uncertain field and the independent reviewer decision. Explain the choice to favor source traceability when accepting a prefill suggestion. |
-| 2:45–4:00 | Walk through the synthetic benchmark and worker-recovery evidence. Explain what the benchmark counted and what survived replacement. |
+| 1:45–2:45 | Show an uncertain field and the reviewer workflow. Identify any simulated role explicitly; an implemented approval screen is not proof of independent participant acceptance. |
+| 2:45–4:00 | Show the 10-file bilingual synthetic evaluation: 33 → 43 exact matches across 54 slots, zero incorrect candidate values and 11 intentionally unresolved slots. Keep the older quotation milestone and scanned evaluations separate. |
 | 4:00–5:00 | Describe how to measure field accuracy and active review time in an approved pilot. Close with the difference between synthetic scope and observed reviewer impact. |
 
-[Demo and evidence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio) · [Source-grounding trade-off](TECHNICAL_NOTE_DOCUMENT_EVIDENCE.md)
+[Demo and evidence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio) · [Selected bilingual benchmark](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/bilingual-quotation-evaluation.md) · [Source-grounding trade-off](TECHNICAL_NOTE_DOCUMENT_EVIDENCE.md)
 
 ## NEXUS AI Control
 
@@ -34,9 +34,9 @@ Use the recorded evidence when a live demo is unavailable. State the tested envi
 | 0:45–1:45 | Open Operations and show an active revision, request metrics, and incident evidence. |
 | 1:45–2:45 | Show a ready candidate that failed the Arabic quality gate. Explain why the release decision requires both operational readiness and a language-specific quality check. |
 | 2:45–4:00 | Show promotion, rollback, and the archived upstream-stall drill. Explain what a failed streaming request reports and why removing a serving endpoint can have a reliability cost. |
-| 4:00–5:00 | State what a sanctioned NVIDIA run would measure. Cover latency by load, memory, failover, and attributable serving cost. |
+| 4:00–5:00 | Show the recorded RTX 3080 report separately from the CPU demo: 80/80 synthetic streaming probes and one 40.949-second observed recovery. Explain the separate failed bilingual quality gate and the need for fresh comparable validation. |
 
-[Architecture case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) · [CPU demo](https://github.com/shah-hussain-bangash/private-gpu-inference-platform#run-the-cpu-demo)
+[Architecture case study](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/CASE-STUDY.md) · [Pinned GPU report](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/c145f1ebe37da2f8f8274fec49ba32453f67fdd0/docs/RTX3080-WORKSTATION-REHEARSAL.md) · [CPU demo](https://github.com/shah-hussain-bangash/private-gpu-inference-platform#run-the-cpu-demo)
 
 ## n8n · Enquiry, CRM, approval and recovery
 
