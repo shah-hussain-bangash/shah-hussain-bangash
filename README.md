@@ -1,8 +1,10 @@
 # Shah Hussain Bangash
 
-**Senior AI Engineer · Enterprise GenAI & Governed Agents**
+**Senior AI Engineer · Enterprise AI Architecture · Azure OpenAI**
 
-UAE. I build Arabic–English AI assistants with Azure OpenAI and Azure AI Search, supporting APIs, and governed workflows. My portfolio focuses on source evidence, controlled execution, evaluation and recovery.
+Dubai, UAE · I build Arabic–English document systems and AI workflows with human approval. My work covers Azure OpenAI, Azure AI Search, APIs and recovery after interrupted operations.
+
+**[Explore my architecture portfolio](https://github.com/shah-hussain-bangash/ai-system-design)** · [NAWA system diagram](https://github.com/shah-hussain-bangash/ai-system-design/blob/main/diagrams/nawa/system-design.png) · [NEXUS design decision](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/ADR-DISPATCH-REVALIDATION.md)
 
 [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/) · [AI portfolio](https://huggingface.co/spaces/shahhussain5592/AI-Engineering-Portfolio) · [Resume summary](docs/SENIOR_AI_ENGINEER_CV.md) · [Portfolio video](https://youtu.be/larVeHcsgnU)
 
@@ -37,4 +39,4 @@ My web, technical SEO, analytics and marketing-automation work has a [separate p
 
 ## Contact
 
-For Senior AI Engineer, GenAI and AI Integration opportunities in the UAE, contact me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/).
+For AI Solutions Architect, Lead AI Engineer and Senior AI Engineer opportunities in the UAE, contact me on [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/).
