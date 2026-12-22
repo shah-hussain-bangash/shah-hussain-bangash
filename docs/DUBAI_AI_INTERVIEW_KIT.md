@@ -3,6 +3,12 @@
 **Shah Hussain Bangash | Dubai, UAE**  
 Senior AI Engineer · Bilingual document AI · Governed agents · Private model serving
 
+## Three short interview stories
+
+- **NAWA · Field accuracy and human review.** “Bidirectional formatting marks were breaking quotation extraction. I normalized them before parsing and kept the original page and excerpt for review. On ten synthetic files, exact matches rose from 33 to 43 of 54 field slots. The extractor left all 11 slots without source evidence blank, and valid drafts still required review.” [Evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/bilingual-quotation-evaluation.md)
+- **NEXUS · Recovering after a lost response.** “A simulated purchase committed, but the response was lost. I reconciled the original operation using its stored receipt after reopening the reference store. The rehearsal recorded exactly one purchase and no replay.” [Recovery drill](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/PROCUREMENT_RECOVERY_DEMO.md)
+- **Private GPU · Release gates and rollback.** “I blocked a regressing model release and verified rollback in an isolated CI workflow. In a separate RTX 3080 workstation run, two load profiles matched all 80 expected synthetic streaming responses. I use the first result to explain release controls and the second to explain observed serving behavior.” [Release checks](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/actions/runs/47135650754) · [Workstation evidence](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/RTX3080-WORKSTATION-REHEARSAL.md)
+
 ## CV summary
 
 Software delivery and digital growth professional with eight-plus years across delivery, real estate marketing, SEO, and GEO, and a master’s in software engineering. At Zenith Group, I build Arabic–English assistants using Azure OpenAI and Azure AI Search and own their APIs and release pipelines. My portfolio covers evidence-grounded document processing, human approvals, and measured private inference reliability.
