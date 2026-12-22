@@ -16,7 +16,7 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 
 | Project | What I built |
 | --- | --- |
-| [NAWA Document Intelligence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio) | Arabic–English quotation extraction and comparison with source evidence and independent human review. A 10-file synthetic holdout improved from 33 to 43 exact fields. [Evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/bilingual-quotation-evaluation.md). |
+| [NAWA Document Intelligence](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio) | Arabic–English quotation extraction and comparison with source evidence and independent human review. A 10-file synthetic holdout improved from 33 to 43 exact matches out of 54 field slots. [Evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/bilingual-quotation-evaluation.md). |
 | [NEXUS AI Control](https://github.com/shah-hussain-bangash/nexus-ai-control) | Governed agent execution with request-bound approvals and reconciliation after uncertain outcomes. Before dispatch, the worker blocks queued work if the tool contract changes or the independent reviewer loses required access. [Tool contract](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/DISPATCH_TOOL_CONTRACT.md) · [Reviewer access](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/DISPATCH_REVIEWER_ACCESS.md) · [Focused Windows and Linux CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/50063176238). |
 | [Private GPU Inference & Reliability Platform](https://github.com/shah-hussain-bangash/private-gpu-inference-platform) | Private model serving with bilingual release gates, rollback and incident diagnostics. On an RTX 3080, both load profiles completed 80/80 requests combined and inference recovered in 40.949 s after an observed outage. [Workstation evidence](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/c145f1ebe37da2f8f8274fec49ba32453f67fdd0/docs/RTX3080-WORKSTATION-REHEARSAL.md). |
 | [FinAgent Enterprise](https://github.com/shah-hussain-bangash/finagent-enterprise) | I built a synthetic AML investigation workflow that ties independent reviewer decisions to report versions and evidence snapshots. All five GitHub Actions jobs passed on the tested revision. [Walkthrough at `6c0bb87`](https://github.com/shah-hussain-bangash/finagent-enterprise/blob/6c0bb8714e8f4abe991712692b01cffbd32bb73f/docs/workspace-demo-walkthrough.md) · [CI results](https://github.com/shah-hussain-bangash/finagent-enterprise/actions/runs/44917079385) |
@@ -24,6 +24,16 @@ In NAWA’s synthetic quotation benchmark, 63 of 72 prefill suggestions were sou
 [Dubai AI interview kit](docs/DUBAI_AI_INTERVIEW_KIT.md) · Two-minute demo, CV bullets, and three measured engineering stories.
 
 For a quick technical review, start with the [NAWA walkthrough](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio#see-the-workflow) and [bilingual evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/bilingual-quotation-evaluation.md). Then open the [NEXUS dispatch architecture decision](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/ADR-DISPATCH-REVALIDATION.md) and [focused CI](https://github.com/shah-hussain-bangash/nexus-ai-control/actions/runs/50063176238).
+
+## How to review my work
+
+These portfolio evaluations use synthetic data. The RTX 3080 figures come from a local workstation rehearsal.
+
+1. **NAWA (60 seconds).** [Open the demo](https://nawa-document-intelligence-demo.onrender.com/) or [read the evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/bilingual-quotation-evaluation.md). Normalizing bidirectional formatting marks improved exact matches from 33 to 43 of 54 field slots across ten synthetic files. The candidate left all 11 slots with no source evidence unresolved.
+2. **NEXUS (45 seconds).** [Read the recovery drill](https://github.com/shah-hussain-bangash/nexus-ai-control/blob/main/docs/PROCUREMENT_RECOVERY_DEMO.md). After a simulated lost response, the connector verified the original receipt and recorded one purchase without replay.
+3. **Private GPU (45 seconds).** [Check the release-gate CI](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/actions/runs/47135650754) and [workstation evidence](https://github.com/shah-hussain-bangash/private-gpu-inference-platform/blob/main/docs/RTX3080-WORKSTATION-REHEARSAL.md). CI checks rejected releases and rollback. The separate RTX 3080 rehearsal matched 80 of 80 expected streaming responses.
+
+For banking roles, see [FinAgent’s release evidence](https://github.com/shah-hussain-bangash/finagent-enterprise/blob/main/docs/05-testing-evidence/13-CURRENT-STATUS-AND-RELEASE-EVIDENCE.md): 724 integration tests passed and 11 were deselected in the documented run.
 
 ## Portfolio Video
 
