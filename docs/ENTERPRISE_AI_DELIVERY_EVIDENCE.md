@@ -25,13 +25,17 @@ Record the deployed revision and the workflow I owned alongside the results. Kee
 
 ## NAWA. Keep extracted values traceable
 
-**Decision.** Keep the source and its version attached to a draft, use deterministic checks for financial values, and route uncertain evidence to an independent reviewer. The reviewer retains the final decision.
+**Decision.** Preserve the source and its version with the draft, normalize bidirectional boundary marks for deterministic extraction, validate financial values and leave unresolved fields for a reviewer.
 
-**Trade-off to explain.** Requiring literal evidence reduces the number of prefilled fields and can add review effort. In an 18-document synthetic model replay, the evidence gate retained **26 of 63** exact candidate citations and improved missing-field handling from **0 of 9 to 9 of 9**. Its standalone multi-page regression suite and original unit tests passed **15 tests**. The public local portal benchmark measures a separate deterministic workflow that offered **63 of 72** source-backed field suggestions across 12 synthetic text quotations.
+**Selected public evidence.** The 10-file synthetic bilingual evaluation contains nine valid inputs with 54 field slots plus one malformed file. Exact matches improved **33 → 43**, incorrect candidate outputs were **zero**, and the candidate withheld all **11 intentionally unresolved slots**. Source citations retained the original line, page, identifier, hash and version. The malformed input was rejected. Linux reproduction is recorded in the same report.
 
-**Operational evidence.** Five loopback trials verified worker replacement and retained source, approval and audit evidence. The recorded median from launching the replacement worker to observing a ready response was **536.91 ms**. The production-mode browser rehearsal used local HTTPS, Keycloak and disposable PostgreSQL. Hosted staging and real-tenant acceptance remain open.
+**Trade-off.** Abstention preserves the evidence boundary but can increase manual review effort. These results cover synthetic text and digital PDFs; OCR quality, model-assisted extraction, real quotations and reviewer performance are separate questions.
 
-[Workflow benchmark](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_WORKFLOW_AND_RECOVERY_BENCHMARK.md) · [Browser rehearsal](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/NAWA_PRODUCTION_MODE_REHEARSAL.md) · [Evidence-gate results and reproduction](https://github.com/shah-hussain-bangash/prompt-engineering/blob/main/case-studies/nawa-quotation-evaluation/EVIDENCE_GUARD_20261201.md)
+**Historical cohorts.** The older 31 → 48 quotation milestone, the 63/72 local workflow summary and the standalone model evidence-gate replay use different fixtures, denominators and configurations. Do not merge their numbers into the selected bilingual result. The standalone gate's public report explicitly states that its portal integration was not established by that replay.
+
+**Acceptance still needed.** The public pilot protocol requires actual consenting reviewers, independently checked answers, a pinned candidate and an approved environment. No participant observations or business time savings are established by the synthetic benchmark.
+
+[Selected bilingual evaluation](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/bilingual-quotation-evaluation.md) · [Older quotation milestone](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/quotation-quality-milestone.md) · [Standalone evidence-gate replay](https://github.com/shah-hussain-bangash/prompt-engineering/blob/main/case-studies/nawa-quotation-evaluation/EVIDENCE_GUARD_20261201.md) · [Reviewer protocol](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/quotation-review-pilot.md)
 
 ## NEXUS. Preserve review authority after timeouts
 
@@ -54,4 +58,4 @@ Record the deployed revision and the workflow I owned alongside the results. Kee
 
 The timed-review scorer was checked using fabricated rows for three started pairs, two complete pairs and one incomplete pair. It reported the task-order split, excluded the incomplete pair from matched timing metrics, and omitted identifiers. This verifies the scoring path. Pilot observations and workplace impact measurements are pending. Keep participant-level rows and source documents in the approved workspace and publish authorized aggregates.
 
-[Timed review protocol and scorer](https://github.com/shah-hussain-bangash/nawa-document-intelligence/blob/main/docs/07-case-study/timed-review-study/README.md)
+[Public reviewer protocol](https://github.com/shah-hussain-bangash/nawa-document-intelligence-portfolio/blob/main/evidence/quotation-review-pilot.md) · [Aggregate measurement guide and calculator](ZENITH_PILOT_MEASUREMENT.md)
